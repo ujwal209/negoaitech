@@ -3,6 +3,9 @@ import Sidebar from "@/components/customer/Sidebar";
 import { getCustomerProfile } from "../../actions/auth";
 import { redirect } from "next/navigation";
 
+
+export const dynamic = "force-dynamic";
+
 export default async function CustomerLayout({
   children,
 }: {

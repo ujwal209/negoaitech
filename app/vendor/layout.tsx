@@ -3,6 +3,8 @@ import Sidebar from "@/components/vendor/Sidebar";
 import { getVendorProfile } from "../actions/auth";
 import { redirect } from "next/navigation";
 
+export const dynamic = "force-dynamic";
+
 export default async function VendorLayout({
   children,
 }: {

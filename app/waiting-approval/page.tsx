@@ -7,6 +7,7 @@ import { signOutAction, checkApprovalStatusAction } from "../actions/auth";
 import { toast } from "sonner";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
+import Link from "next/link";
 
 export default function WaitingApprovalPage() {
   const router = useRouter();
